@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "agent-guard-rails"
 version = "0.1.0"
-description = "Composable output guardrails for LLM responses — MaxLength, ForbiddenPhrase, Regex, Custom, with and/or/not combinators. Zero dependencies."
+description = "Composable output guardrails for LLM responses — length, phrase, regex and custom checks with and/or/not combinators. Zero dependencies."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -18,6 +18,11 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://github.com/MukundaKatta/agent-guard-rails"
+Repository = "https://github.com/MukundaKatta/agent-guard-rails"
+Issues = "https://github.com/MukundaKatta/agent-guard-rails/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+agent_guard_rails = ["py.typed"]
